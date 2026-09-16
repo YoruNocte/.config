@@ -33,7 +33,26 @@ gnome-2048
 vulkan-tools
 amberol
 sshfs
-sshpass
+ffmpegthumbnailer
+mpv 
+discord
+niri
+prismlauncher
+
+
+
+
+
+========
+Flatpak
+========
+flathub com.obsproject.Studio
+flathub com.obsproject.Studio.Plugin.PipeWireAudioCapture
+flathub com.infinipaint.infinipaint
+
+
+
+
 
 ========
 AUR
@@ -41,26 +60,23 @@ AUR
 vscodium-bin
 brave-bin
 localsend
-niri
-discord
 sddm-silent-theme
+ttf-times-new-roman
 
 
-========
-Flatpak
-========
-flatpak install flathub com.obsproject.Studio
-flatpak install flathub com.obsproject.Studio.Plugin.PipeWireAudioCapture
-flatpak install flathub com.infinipaint.infinipaint
+
 
 
 ========
-YAY
+From Scratch 
 ========
 pacman --needed base-devel git
+
 git clone https://aur.archlinux.org/yay.git
 cd yay
 makepkg -si
+
+
 
 
 ========
