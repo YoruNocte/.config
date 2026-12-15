@@ -3,10 +3,10 @@ pacman
 ========
 nautilus (files) 
 ghostty (termal) 
-neovim
+vim
 torbrowser-lanuncher
 filelight 
-fuzzle
+fuzzel
 sddm (systemctl enable)
 xwayland-satellite
 fastfetch
@@ -26,30 +26,17 @@ xdg-desktop-portal-gnome
 waybar
 otf-font-awesome
 pavucontrol
-libreoffice-still
 zathura-pdf-mupdf
 sushi
 gnome-2048
 vulkan-tools
 amberol
 sshfs
+sshpass
 ffmpegthumbnailer
 mpv 
 discord
 niri
-prismlauncher
-
-
-
-
-
-========
-Flatpak
-========
-flathub com.obsproject.Studio
-flathub com.obsproject.Studio.Plugin.PipeWireAudioCapture
-flathub com.infinipaint.infinipaint
-
 
 
 
@@ -61,8 +48,22 @@ vscodium-bin
 brave-bin
 localsend
 sddm-silent-theme
-ttf-times-new-roman
+wlogout
 
+
+
+
+========
+Flatpak
+========
+com.obsproject.Studio
+com.obsproject.Studio.Plugin.PipeWireAudioCapture
+com.infinipaint.infinipaint
+com.collaboraoffice.Office
+org.freecad.FreeCAD
+net.kuribo64.melonDS
+io.mgba.mGBA
+org.azahar_emu.Azahar
 
 
 
@@ -71,7 +72,6 @@ ttf-times-new-roman
 From Scratch 
 ========
 pacman --needed base-devel git
-
 git clone https://aur.archlinux.org/yay.git
 cd yay
 makepkg -si
