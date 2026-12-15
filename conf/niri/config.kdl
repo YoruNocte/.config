@@ -45,12 +45,12 @@ input {
     }
     
     mouse {
-	accel-speed 0.0
-	accel-profile "flat"
+		accel-speed 0.0
+		accel-profile "flat"
 
-	scroll-method "on-button-down"
-	scroll-button 274
-	middle-emulation
+		scroll-method "on-button-down"
+	 	scroll-button 274
+		//middle-emulation
     }
 
     warp-mouse-to-focus
@@ -58,18 +58,20 @@ input {
 	 workspace-auto-back-and-forth
 }
 
-output "eDP-1" {
-    mode "1920x1080@120.030"
-    scale 1.25
-    transform "normal"
-    position x=2048 y=60
+output "DP-1" {
+	mode "1920x1080@60.000"
+	position x=-1920 y=0
 }
 output "DP-2" {
-    mode "2560x1440@100.000"
-    scale 1.25
-    position x=0 y=0 
+	mode "1920x1080@119.982"
+	scale 1
+	transform "normal"
+	position x=0 y=0
 }
-
+output "HDMI-A-1" {
+	mode "1920x1080@60.000"
+	position x=1920 y=0
+} 
 // Settings that influence how windows are positioned and sized.
 // Find more information on the wiki:
 // https://niri-wm.github.io/niri/Configuration:-Layout
@@ -137,7 +139,7 @@ layout {
         //
         // The focus ring only draws around the active window, so the only place
         // where you can see its inactive-color is on other monitors.
-        inactive-color "c54fba"
+        inactive-gradient from="954ec4" to="a8399d"
 
         // You can also use gradients. They take precedence over solid colors.
         // Gradients are rendered the same as CSS linear-gradient(angle, from, to).
@@ -193,49 +195,52 @@ animations {
     // slowdown 3.0
 }
 
-// Window rules let you adjust behavior for individual windows.
-// Find more information on the wiki:
-// https://niri-wm.github.io/niri/Configuration:-Window-Rules
 
-// Work around WezTerm's initial configure bug
-// by setting an empty default-column-width.
-window-rule {
-    // This regular expression is intentionally made as specific as possible,
-    // since this is the default config, and we want no false positives.
-    // You can get away with just app-id="wezterm" if you want.
-    match app-id=r#"^org\.wezfurlong\.wezterm$"#
-    default-column-width {}
-}
 
-// Open the Firefox picture-in-picture player as floating by default.
+
+
+/////////////////////////////////////////////////////////////////////
 window-rule {
-    // This app-id regular expression will work for both:
-    // - host Firefox (app-id is "firefox")
-    // - Flatpak Firefox (app-id is "org.mozilla.firefox")
-    match app-id=r#"firefox$"# title="^Picture-in-Picture$"
-    open-floating true
+	match app-id="^brave-browser$"
+	open-maximized true
 }
 
 window-rule {
-    match app-id="^discord$"
-    open-maximized true
-}
+	match title="^Picture in picture$"
+   open-floating true
 
-// Example: block out two password managers from screen capture.
-// (This example rule is commented out with a "/-" in front.)
-/-window-rule {
-    match app-id=r#"^org\.keepassxc\.KeePassXC$"#
-    match app-id=r#"^org\.gnome\.World\.Secrets$"#
-
-    block-out-from "screen-capture"
-
-    // Use this instead if you want them visible on third-party screenshot tools.
-    // block-out-from "screencast"
+	default-column-width  {proportion 0.29;}
+	default-window-height {proportion 0.30;}
 }
 
 window-rule {
-    geometry-corner-radius 10
-    clip-to-geometry true
+   match app-id="^discord$"
+   open-maximized true
+}
+
+window-rule {
+   geometry-corner-radius 10
+   clip-to-geometry true
+}
+
+window-rule {
+	match app-id="^org.freecad.FreeCAD$"
+	open-maximized true
+}
+
+window-rule {
+	match app-id="^codium"
+	open-maximized true
+}
+
+window-rule {
+	match app-id="^com.collaboraoffice.Office$"
+	open-maximized true
+}
+
+window-rule {
+	match app-id="^net.kuribo64.melonDS$"
+	open-maximized true
 }
 
 /////////////////////////////////////////////////////////////////////
