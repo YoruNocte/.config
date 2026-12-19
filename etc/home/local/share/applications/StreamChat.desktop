@@ -1,8 +1,0 @@
-[Desktop Entry]
-Name=Stream Chat
-Comment=YoruNocte's stream chat
-Exec=brave --app=https://dashboard.twitch.tv/popout/u/yorunocte/stream-manager/chat?uuid=8f66c8ed5ab020d60b7bb7cb668d8955
-Icon=brave
-Terminal=false
-Type=Application
-Categories=Network;
