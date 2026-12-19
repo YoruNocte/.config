@@ -37,6 +37,7 @@ ffmpegthumbnailer
 mpv 
 discord
 niri
+mako
 
 
 
@@ -64,6 +65,7 @@ org.freecad.FreeCAD
 net.kuribo64.melonDS
 io.mgba.mGBA
 org.azahar_emu.Azahar
+com.orcaslicer.OrcaSlicer
 
 
 
